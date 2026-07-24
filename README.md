@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hey there! I'm Max
+
+I have a knack for hearing business and translating it into tech solutions! I do golf ⛳️, cycling 🚴‍♂️ and coffee ☕️ too!
+
+---
+
+
 
 <!--
 **maxim915/maxim915** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

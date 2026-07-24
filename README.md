@@ -2,8 +2,7 @@
 
 I have a knack for hearing business and translating it into tech solutions! I do golf ⛳️, cycling 🚴‍♂️ and coffee ☕️ too!
 
----
-
+Fullstack engineer from A-Z, turning ideas into fully functional live applications across different platforms. Heavy on typescript/javascript-based frameworks, and success means when I don't need to teach the first-time end user on how to use and navigate what I built.
 
 
 <!--
